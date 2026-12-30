@@ -1,0 +1,28 @@
+# Derleme çıktıları
+bin/
+obj/
+out/
+
+# Visual Studio ve IDE dosyaları
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.DotSettings.user
+
+# Yerel veri tabanı bağlantı bilgileri (depoya eklenmez)
+appsettings.json
+src/OtelRezervasyon.Arayuz/appsettings.json
+*.local.json
+
+# Test sonuçları
+TestResults/
+*.trx
+*.coverage
+
+# İşletim sistemi dosyaları
+.DS_Store
+Thumbs.db
